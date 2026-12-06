@@ -36,7 +36,7 @@ I combine **supply chain** and **data**. My goal is to use analytics to make sup
 
 ## 🌍 Languages
 
-English (IELTS 7.5) · learning French
+English (C1) · learning French
 
 ---
 
