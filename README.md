@@ -1,6 +1,6 @@
 # Hi, I'm Mohd Imran 👋
 
-**MSc student in Smart & Sustainable Supply Chain Management at ICN Business School, France**
+**MSc student in Smart & Sustainable Supply Chain Management at ICN Business School, France**<br>
 Computer Applications graduate (BCA, 2025, Bangalore) · Supply chain operations experience · Based in Paris / Île-de-France
 
 I combine **supply chain** and **data**. My goal is to use analytics to make supply chains leaner and greener, starting with modernizing my family's furniture and textile business in India.
@@ -30,8 +30,8 @@ I combine **supply chain** and **data**. My goal is to use analytics to make sup
 
 ## 🛠️ Skills
 
-**Supply chain:** inventory management · demand forecasting · logistics and transport · sustainability (CO2e)
-**Data & tech:** Python (pandas, NumPy, Matplotlib) · data analysis
+**Supply chain:** inventory management · demand forecasting · logistics and transport · sustainability (CO2e)<br>
+**Data & tech:** Python (pandas, NumPy, Matplotlib) · data analysis<br>
 **Creative:** video editing · graphic design · Adobe Photoshop · content creation · AI content creation
 
 ## 🌍 Languages
